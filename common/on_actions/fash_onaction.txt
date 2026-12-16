@@ -1,0 +1,11 @@
+﻿on_yearly_pulse_country = {
+	trigger = {
+
+    }
+    effect = {
+        trigger_event = {
+            id = fash_onaction.1
+            days = 1
+        }
+    }
+}

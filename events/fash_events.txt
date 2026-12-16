@@ -1,12 +1,12 @@
- namespace = do_parties
+ namespace = fash_events
 
- do_parties.1 = {
+ fash_events.100 = { ### CONCLUSION
 	type = country_event
 	placement = root
 
-	title = do_parties.1.t
-	desc = do_parties.1.d
-	flavor = do_parties.1.f
+	title = fash_events.100.t
+	desc = fash_events.100.d
+	flavor = fash_events.100.f
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
@@ -17,14 +17,11 @@
 	cooldown = { days = stupidly_long_modifier_time }
 
 	trigger = {
-		#Fired by on_action
+		has_technology_researched = corporativism
 	}
 
 	immediate = {
-		add_variable = verdes_on
-		add_variable = bolos_on
-		add_variable = coludos_on
-		add_variable = prietos_on
+		
 	}
 
 	after = {
@@ -32,7 +29,8 @@
 	}
 
 	option = {
-		name = do_parties.1.a
+		name = fash_events.1.a
 		default_option = yes
+		
 	}
 }

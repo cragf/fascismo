@@ -1,0 +1,51 @@
+﻿futurism_progress_bar = {
+	name = "futurism_progress_bar"
+	desc = "futurism_progress_bar_desc"
+
+	progress_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_bad_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_bad_glow_line.dds"
+
+	monthly_progress = {
+		scope:journal_entry ?= {
+			
+		}
+	}
+	start_value = 0
+	min_value = 0
+	max_value = 100
+}
+ethonationalism_progress_bar = {
+	name = "ethonationalism_progress_bar"
+	desc = "ethonationalism_progress_bar_desc"
+
+	progress_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_bad_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_bad_glow_line.dds"
+
+	monthly_progress = {
+		scope:journal_entry ?= {
+			
+		}
+	}
+	start_value = 0
+	min_value = 0
+	max_value = 100
+}
+corporativism_progress_bar = {
+	name = "corporativism_progress_bar"
+	desc = "corporativism_progress_bar_desc"
+
+	progress_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_bad_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_bad_glow_line.dds"
+
+	monthly_progress = {
+		scope:journal_entry ?= {
+			
+		}
+	}
+	start_value = 0
+	min_value = 0
+	max_value = 100
+}

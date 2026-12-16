@@ -1,0 +1,17 @@
+﻿weight_fasiscms_effect = {
+    set_variable = {
+        name = corpo_weight
+        value = "je:je_fascism_1.scripted_bar_progress(futurism_progress_bar)"
+        multiply = 0.02 
+    }
+    set_variable = {
+        name = future_weight
+        value = "je:je_fascism_1.scripted_bar_progress(corporativism_progress_bar)"
+        multiply = 0.02 
+    }
+    set_variable = {
+        name = nation_weight
+        value = "je:je_fascism_1.scripted_bar_progress(ethonationalism_progress_bar)"
+        multiply = 0.02 
+    }
+}
