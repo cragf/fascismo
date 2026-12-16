@@ -1,0 +1,9 @@
+﻿interest_group_ideology_ideology_futurist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}

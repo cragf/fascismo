@@ -1,3 +1,12 @@
 ﻿corporativism_was_stronger = {
-    
+    corpo_weight > future_weight
+    corpo_weight > nation_weight
+}
+futurism_was_stronger = {
+    future_weight > corpo_weight
+    future_weight > nation_weight
+}
+ethnonationalism_was_stronger = {
+    nation_weight > corpo_weight
+    nation_weight > future_weight
 }

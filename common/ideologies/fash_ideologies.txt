@@ -69,6 +69,7 @@
 
 	country_trigger = {
 		has_technology_researched = political_agitation
+		has_global_variable = futurism_happened
 		NOT = {
 			c:BRZ ?= this
 		}
@@ -1811,7 +1812,7 @@ ideology_futurist_leader = {
 		}
 		multiply = {
 			value = 1
-			add = modifier:interest_group_ideology_corporatist_leader_leader_chance_mult
+			add = modifier:interest_group_ideology_ideology_futurist_leader_chance_mult
 			desc = "EVENTS_AND_OTHER_EFFECTS"
 		}
 	}
@@ -1895,7 +1896,7 @@ ideology_futurist_leader = {
 		}
 		multiply = {
 			value = 1
-			add = interest_group.modifier:interest_group_ideology_corporatist_leader_leader_chance_mult
+			add = interest_group.modifier:interest_group_ideology_ideology_futurist_leader_chance_mult
 			desc = "EVENTS_AND_OTHER_EFFECTS"
 		}
 	}

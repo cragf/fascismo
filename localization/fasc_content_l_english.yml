@@ -2,9 +2,20 @@
 
 ## movements
 
-movement_futurist: "Futurist movement"
-movement_fascist_future: "Fascist movement"
-movement_fascist_corporate: "Fascist movement"
-movement_fascist_national: "Fascist movement"
+ movement_futurist: "Futurist movement"
+ movement_fascist_future: "Fascist movement"
+ movement_fascist_corporate: "Fascist movement"
+ movement_fascist_national: "Fascist movement"
 
-futurism_progress_bar_desc: ""
+
+# pb
+
+ corporativism_progress_bar: "Corporativists: ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/100)"
+ corporativism_progress_bar_desc: "Corporativists"
+ futurism_progress_bar: "Futurists: ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/100)"
+ futurism_progress_bar_desc: "Futurists"
+ ethnonationalism_progress_bar: "Ethnonationalists: ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/100)"
+ ethnonationalism_progress_bar_desc: "Ethnonationalists"
+
+
+### events
