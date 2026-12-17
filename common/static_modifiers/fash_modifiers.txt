@@ -1,0 +1,4 @@
+﻿fascist_agitation = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
+    state_pop_support_movement_futurist_mult = 2
+}

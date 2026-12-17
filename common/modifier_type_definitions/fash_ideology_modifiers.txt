@@ -1,4 +1,79 @@
-﻿interest_group_ideology_ideology_futurist_leader_chance_mult={
+﻿interest_group_ideology_futurist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+state_pop_support_movement_futurist_add = {
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+state_pop_support_movement_futurist_mult = {
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+state_pop_support_movement_fascist_future_add = {
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+state_pop_support_movement_fascist_future_mult = {
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+state_pop_support_movement_fascist_national_add = {
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+state_pop_support_movement_fascist_national_mult = {
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+state_pop_support_movement_fascist_coporate_add = {
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+state_pop_support_movement_fascist_coporate_mult = {
 	script_only = yes
 	decimals=0
 	color=neutral

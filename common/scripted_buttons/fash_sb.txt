@@ -1,0 +1,47 @@
+﻿fash_favor_a_movement_buttton = { ## will show only once
+	name = "fash_favor_a_movement_buttton"
+	desc = "fash_favor_a_movement_buttton_desc"
+
+	ai_chance = {
+		value = 10
+	}
+
+	visible = {
+		NOT = {
+			has_variable = decided_a_way
+		}
+	}
+
+	possible = {
+		
+	}
+
+	effect = {
+		trigger_event = fash_events.200
+        set_variable = decided_a_way
+	}
+}
+promote_agitation_buttton = {
+	name = "promote_agitation_buttton"
+	desc = "promote_agitation_buttton_desc"
+
+	ai_chance = {
+		value = 10
+	}
+
+	visible = {
+	}
+
+	possible = {
+		NOT = {
+            has_variable = promote_agitation_var
+        }
+	}
+
+	effect = {
+        set_variable = {
+            name = promote_agitation_var
+            days = 365
+        }
+	}
+}
