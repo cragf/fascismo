@@ -1,4 +1,4 @@
- namespace = fash_events
+﻿namespace = fash_events
 
 
  fash_events.2 = { ### art vanguards explanation

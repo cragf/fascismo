@@ -8,6 +8,13 @@
  movement_fascist_national: "Fascist movement"
 
 
+## ideologies
+
+ ideology_futurist_leader: "Futurism"
+ ideology_futurist_movement: "Futurism"
+ ideology_futurist_leader_desc: "Futurism"
+ ideology_futurist_movement_desc: "Futurism"
+
 # pb
 
  corporativism_progress_bar: "Corporativists: ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/100)"
@@ -19,3 +26,9 @@
 
 
 ### events
+## sb
+
+ fash_favor_a_movement_buttton: "Favor a movement"
+ fash_favor_a_movement_buttton_desc: "We must decide the route fascism must take"
+ promote_agitation_buttton: "Promote Agitation"
+ promote_agitation_buttton_desc: "The will of the State must be shown"
